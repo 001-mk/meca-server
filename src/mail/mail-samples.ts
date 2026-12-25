@@ -1,0 +1,60 @@
+import type { MailTemplate } from './mail.service';
+
+/** Realistic sample data for every email template; used by the preview page and the rendering test. */
+export const MAIL_SAMPLES: Record<MailTemplate, Record<string, unknown>> = {
+  newAdmin: {
+    name: 'Priya Raman',
+    email: 'priya@example.com',
+    phone: '9876543210',
+    password: 'Temp-Pass-2026',
+    role: 'admin',
+    loginUrl: 'https://admin.example.com/login',
+  },
+  passwordUpdated: { name: 'Priya Raman', email: 'priya@example.com', password: 'New-Pass-2026', loginUrl: 'https://admin.example.com/login' },
+  passwordChanged: { name: 'Priya Raman', timestamp: '24/10/2026, 3:40 pm', resetUrl: 'https://admin.example.com/forgot-password' },
+  adminDeleted: {
+    name: 'Priya Raman',
+    email: 'priya@example.com',
+    role: 'admin',
+    supportEmail: 'support@example.com',
+    contactUrl: 'https://example.com/contact',
+  },
+  passwordReset: { resetLink: 'https://admin.example.com/reset-password/3f1c9b7e2a', expiresInMinutes: 10 },
+  passwordSuccess: { timestamp: '24/10/2026, 3:40 pm', loginUrl: 'https://admin.example.com/login' },
+  enquiry: {
+    enquiryId: '8f14e45f-ceea-467f-a0e6-5a1c2b3d4e5f',
+    name: 'Arun Kumar',
+    email: 'arun@example.com',
+    phone: '9123456780',
+    company: 'Kumar Textiles',
+    message: 'Hi, we need an e-commerce website with inventory sync.\nCould you share a quote and timeline?',
+    timestamp: '24/10/2026, 3:40 pm',
+    adminUrl: 'https://admin.example.com/enquiries',
+  },
+  enquiryUser: {
+    name: 'Arun Kumar',
+    message: 'Hi, we need an e-commerce website with inventory sync.\nCould you share a quote and timeline?',
+    enquiryId: '8f14e45f-ceea-467f-a0e6-5a1c2b3d4e5f',
+  },
+  jobApplication: {
+    applicationId: '2b7e1f0a-4c3d-4e5f-9a8b-7c6d5e4f3a2b',
+    role: 'Full Stack Developer',
+    name: 'Divya Shankar',
+    email: 'divya@example.com',
+    phone: '9876543210',
+    city: 'Coimbatore',
+    experience: '1–3 years',
+    noticePeriod: '30 days',
+    portfolioUrl: 'https://github.com/example',
+    resumeUrl: 'https://media.example.com/resumes/2026/12/cv.pdf',
+    coverLetter: 'I have built two Next.js apps in production and would love to work on client projects.',
+    timestamp: '08/12/2026, 11:20 am',
+    adminUrl: 'https://admin.example.com',
+  },
+  jobApplicationUser: {
+    applicationId: '2b7e1f0a-4c3d-4e5f-9a8b-7c6d5e4f3a2b',
+    role: 'Full Stack Developer',
+    name: 'Divya Shankar',
+  },
+  newsletter: { unsubscribeUrl: 'https://api.example.com/mec-api/news/unsubscribe?email=reader%40example.com&token=sample' },
+};
